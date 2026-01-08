@@ -1,0 +1,272 @@
+ body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .header {
+            background-color: #10bd7a;
+            color: rgb(201, 10, 10);
+            padding: 10px 0;
+            text-align: center;
+        }
+        .login {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        .login img{
+    max-width: 100px;
+    height: 100px;
+    }
+        .login ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+        .login ul li {
+            display: inline;
+        }
+        .login ul li a {
+            color: rgb(52, 18, 199);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .login ul li a:hover {
+            text-decoration: underline;
+        }
+        .content {
+            padding: 20px;
+    align-items: center;
+    display: flex;
+        }
+        .content h1 {
+            text-align: center;
+            color: #333;
+        }
+        .content h2 {
+            color: #555;
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        } 
+
+            body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background-color:#f8f8f8;
+}
+.login img{
+    max-width: 100px;
+    height: 100px;
+}
+.login{
+    display: flex;
+    gap: 500px;
+}
+.login ul{
+    list-style: none;
+    display: flex;
+    gap: 100px;
+}
+.login a{
+    text-decoration: none;
+    color: black;
+}
+.login a:hover{
+    color: blue;
+}
+.login button{
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 10px 20px;
+}
+.accueil{
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background-color:#e0e0e0;
+}
+.accueil h1{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    color:rgb(97, 97, 168);
+    text-transform: uppercase;
+}
+.accueil p{
+    text-align: center;
+}
+.accueil img{
+    max-width: 100%;
+    height: auto;
+    margin-top: 50px;
+}
+.products{
+    padding: 50px;
+    text-transform: uppercase;
+}
+.products-list{
+    display: grid;
+    gap: 50px;
+    grid-template-columns: repeat(3,1fr);
+}
+.products-item{
+   background-color: white; 
+   padding: 20px;
+   border-radius: 5px;
+   text-align: center;
+}
+.products-item img{
+    max-width: 100%;
+    height: auto;
+    background-color: white;
+}
+.footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        } 
+
+      body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #23abc4;
+        }
+        .header {
+            background-color: #d2f792;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+    
+        .logo img {
+            height: 200px;
+
+    
+        }
+        .pages ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+        .pages ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+       
+
+        .pages ul li a {
+            color: rgb(4, 27, 235);
+            text-decoration: none;
+            font-weight: bold;
+
+        }
+     .pages ul li a:hover {
+            text-decoration: underline;
+
+        } 
+        .content {
+            padding: 20px;
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }   
+
+           body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        header, section {
+            margin-bottom: 20px;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #333;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul li {
+            margin-bottom: 10px;
+        }
+        a {
+            text-decoration: none;
+            color: #0066cc;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        form label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        form input[type="email"],
+        form input[type="password"] {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        form input[type="submit"] {
+            background-color: #28a745;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        form input[type="submit"]:hover {
+            background-color: #218838;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #fff;
+            border-top: 1px solid #ccc;
+        }
+        .footer a {
+            color: #0066cc;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
